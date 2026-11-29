@@ -1,14 +1,23 @@
 # Student Portfolio
 
-## About Me
-I am a student.
+## About
+I am a first-year B.Tech CSE student learning programming and web development.
 
 ## Skills
 - Python
 - HTML
 - CSS
-- Java
+- Git and GitHub
+- Markdown
 
 ## Projects
-- Portfolio Website
-- Library Website
+- **Python Programming:** Practising Python programming concepts.
+- **Responsive Web Page:** Practising HTML and CSS.
+- **Student Portfolio:** Creating documentation using Markdown.
+
+## Documentation
+This repository demonstrates Markdown formatting, headings, lists, and code blocks.
+
+## Contact
+Contact details can be added here if required.
+```[cite: 1]
